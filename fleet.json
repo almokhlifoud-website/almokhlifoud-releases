@@ -1,0 +1,114 @@
+{
+  "apps": {
+    "anicraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
+    "cadcraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
+    "filmcraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
+    "mailcraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
+    "notecraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
+    "soundcraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
+    "artcraft-launcher": {
+      "pin": "0.2.11"
+    },
+    "gridcraft": {
+      "floor": "0.27.0",
+      "pin": "0.33.0"
+    },
+    "wordcraft": {
+      "pin": "0.1.1"
+    }
+  },
+  "devices": {
+    "4c1a2330c66ec7d2": {
+      "pin": {
+        "gridcraft": "0.33.0"
+      }
+    },
+    "1e4b3f0ede132bdb": {
+      "pin": {
+        "artcraft-launcher": "0.2.16",
+        "gridcraft": "0.34.0"
+      }
+    },
+    "7d1504c2e3c22c84": {
+      "pin": {
+        "artcraft-launcher": "0.2.16",
+        "gridcraft": "0.34.0"
+      }
+    }
+  },
+  "notices": [
+    {
+      "id": "n-1797238478",
+      "title": "تحديث جديد: Almokhlifoud Apps 0.2.7",
+      "body": "تنبيهات من قسم التقنية، وزر حذف البرنامج مع كل برامجه، ووقت الدخول والخروج",
+      "at": "2026-12-14T08:54:38Z",
+      "codes": [
+        "7d1504c2e3c22c84"
+      ],
+      "kind": "update"
+    },
+    {
+      "id": "n-1797241485",
+      "title": "تجربه الانشر",
+      "body": "12",
+      "at": "2026-12-14T09:44:45Z",
+      "codes": [
+        "7d1504c2e3c22c84"
+      ],
+      "kind": "notice"
+    },
+    {
+      "id": "n-1797244460",
+      "title": "تحديث جديد: Almokhlifoud Apps 0.2.9",
+      "body": "أزرار بلون بنفسجي نيون، مسافة أوضح في بطاقات البرامج، زر الحذف بالأحمر، والتثبيت أول مرة على النسخة المحددة، وإشعار لما ينزل تحديث للانشر.",
+      "at": "2026-12-14T10:34:20Z",
+      "codes": [
+        "7d1504c2e3c22c84"
+      ],
+      "kind": "update"
+    },
+    {
+      "id": "n-1797320359",
+      "title": "تحديث جديد: Mxcel 0.27.0",
+      "body": "فتح الملفات الضخمة أسرع بالضعف تقريباً، وحفظها (Ctrl+S) صار في الخلفية بدون تعليق، وCtrl+P يفتح صفحة الطباعة للخلايا المحددة",
+      "at": "2026-12-15T07:39:19Z",
+      "codes": [
+        "7d1504c2e3c22c84"
+      ],
+      "kind": "update"
+    }
+  ],
+  "approved": [
+    "1e4b3f0ede132bdb",
+    "4c1a2330c66ec7d2",
+    "7d1504c2e3c22c84",
+    "92ef7b2778bfceee",
+    "a5fc12086184f085",
+    "b89a87949159c1db"
+  ],
+  "at": 1798383071
+}
